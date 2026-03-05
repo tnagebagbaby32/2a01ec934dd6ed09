@@ -1,0 +1,336 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:05.24,Default,,0,0,0,,{\i1}From the farthest reaches of outer space{\i0}
+Dialogue: 0,0:00:06.08,0:00:08.16,Default,,0,0,0,,{\i1}Lies an evil clan{\i0}
+Dialogue: 0,0:00:08.24,0:00:11.36,Default,,0,0,0,,{\i1}They are racing across the universe{\i0}
+Dialogue: 0,0:00:11.96,0:00:14.16,Default,,0,0,0,,{\i1}For an energy source{\i0}
+Dialogue: 0,0:00:14.24,0:00:17.20,Default,,0,0,0,,{\i1}Heroes of the world, heroes all unite{\i0}
+Dialogue: 0,0:00:18.48,0:00:20.36,Default,,0,0,0,,{\i1}They defend the Earth{\i0}
+Dialogue: 0,0:00:21.64,0:00:25.28,Default,,0,0,0,,{\i1}They defend the Earth!{\i0}
+Dialogue: 0,0:00:25.88,0:00:28.40,Default,,0,0,0,,{\i1}Aliens invading Earth for cocoa beans{\i0}
+Dialogue: 0,0:00:28.48,0:00:31.32,Default,,0,0,0,,{\i1}Prized throughout the galaxy{\i0}
+Dialogue: 0,0:00:31.40,0:00:34.36,Default,,0,0,0,,{\i1}They're coming soon, they're coming fast{\i0}
+Dialogue: 0,0:00:34.44,0:00:37.28,Default,,0,0,0,,{\i1}I don't know if we can last{\i0}
+Dialogue: 0,0:00:37.36,0:00:43.00,Default,,0,0,0,,{\i1}So we all need a savior{\i0}\N{\i1}To defend our planet Earth{\i0}
+Dialogue: 0,0:01:29.00,0:01:31.88,Default,,0,0,0,,SPECIAL EPISODE:\NSAVING PLANET EARTH - PART 2
+Dialogue: 0,0:01:45.00,0:01:46.64,Default,,0,0,0,,Powerful Punch!
+Dialogue: 0,0:01:52.72,0:01:55.00,Default,,0,0,0,,Thank goodness\Nmy house is still in one piece!
+Dialogue: 0,0:01:56.32,0:01:57.84,Default,,0,0,0,,You dare cause trouble?
+Dialogue: 0,0:01:57.92,0:01:59.04,Default,,0,0,0,,Face the consequences.
+Dialogue: 0,0:02:02.56,0:02:04.48,Default,,0,0,0,,What? That had no effect on him!
+Dialogue: 0,0:02:04.56,0:02:06.92,Default,,0,0,0,,Which bug bit me?
+Dialogue: 0,0:02:07.64,0:02:10.92,Default,,0,0,0,,-Run, Yaya!\N-There's the bug!
+Dialogue: 0,0:02:14.44,0:02:16.68,Default,,0,0,0,,What? Where did she go?
+Dialogue: 0,0:02:16.76,0:02:18.44,Default,,0,0,0,,{\an8}-Combo…\N-Attack!
+Dialogue: 0,0:02:19.92,0:02:22.20,Default,,0,0,0,,Super Speed Spin!
+Dialogue: 0,0:02:22.28,0:02:24.12,Default,,0,0,0,,Super Sonic Punch!
+Dialogue: 0,0:02:24.20,0:02:26.60,Default,,0,0,0,,Thousand Speed Kick!
+Dialogue: 0,0:02:30.76,0:02:32.80,Default,,0,0,0,,Claw Clamp Attack!
+Dialogue: 0,0:02:40.84,0:02:43.64,Default,,0,0,0,,How dare you! Let go of my friends!
+Dialogue: 0,0:02:44.88,0:02:46.32,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:02:46.40,0:02:48.40,Default,,0,0,0,,Whirling Wind!
+Dialogue: 0,0:02:59.88,0:03:02.04,Default,,0,0,0,,What? Shadow Tiger!
+Dialogue: 0,0:03:04.52,0:03:05.72,Default,,0,0,0,,Attack!
+Dialogue: 0,0:03:11.52,0:03:14.80,Default,,0,0,0,,What a cute cat, bro.
+Dialogue: 0,0:03:14.88,0:03:17.64,Default,,0,0,0,,Did you buy it or find it?
+Dialogue: 0,0:03:17.72,0:03:19.76,Default,,0,0,0,,Gopal! Help us!
+Dialogue: 0,0:03:21.24,0:03:22.64,Default,,0,0,0,,Lightning Bolt!
+Dialogue: 0,0:03:25.96,0:03:29.00,Default,,0,0,0,,I spot lightning out there.\NIt looks like it's going to rain!
+Dialogue: 0,0:03:30.20,0:03:32.24,Default,,0,0,0,,Come out of that shell if you dare!
+Dialogue: 0,0:03:32.32,0:03:34.76,Default,,0,0,0,,This shell is like my home, bro.
+Dialogue: 0,0:03:34.84,0:03:36.56,Default,,0,0,0,,I can't leave it.
+Dialogue: 0,0:03:36.64,0:03:39.84,Default,,0,0,0,,Come on in, bro. Come on.
+Dialogue: 0,0:03:39.92,0:03:41.56,Default,,0,0,0,,Coward!
+Dialogue: 0,0:03:41.64,0:03:43.60,Default,,0,0,0,,If you don't want to come in,
+Dialogue: 0,0:03:43.68,0:03:45.92,Default,,0,0,0,,let me bring this armor over to you.
+Dialogue: 0,0:03:46.00,0:03:47.68,Default,,0,0,0,,Armor Spin!
+Dialogue: 0,0:03:50.00,0:03:51.76,Default,,0,0,0,,Earth Barrier!
+Dialogue: 0,0:03:51.84,0:03:53.36,Default,,0,0,0,,Shadow Jump!
+Dialogue: 0,0:04:02.92,0:04:04.56,Default,,0,0,0,,These pincers are too strong!
+Dialogue: 0,0:04:04.64,0:04:06.08,Default,,0,0,0,,Use your powers, Gopal!
+Dialogue: 0,0:04:07.84,0:04:08.88,Default,,0,0,0,,That's right!
+Dialogue: 0,0:04:08.96,0:04:11.40,Default,,0,0,0,,Red Bean Buns Transformation!
+Dialogue: 0,0:04:17.08,0:04:18.40,Default,,0,0,0,,Yay! Thanks, Gopal!
+Dialogue: 0,0:04:21.88,0:04:23.88,Default,,0,0,0,,Ouch! What?
+Dialogue: 0,0:04:26.40,0:04:28.84,Default,,0,0,0,,My boss said you were strong.
+Dialogue: 0,0:04:28.92,0:04:31.36,Default,,0,0,0,,But you're a weakling, bro.
+Dialogue: 0,0:04:31.44,0:04:33.84,Default,,0,0,0,,Hey, who is your boss?
+Dialogue: 0,0:04:33.92,0:04:37.28,Default,,0,0,0,,Hey, that's a secret, bro.
+Dialogue: 0,0:04:38.92,0:04:43.36,Default,,0,0,0,,Now, taste my 30 Ton Claw Attack!
+Dialogue: 0,0:04:44.48,0:04:46.56,Default,,0,0,0,,French Loaf Shot!
+Dialogue: 0,0:04:46.64,0:04:47.88,Default,,0,0,0,,What?
+Dialogue: 0,0:04:49.72,0:04:51.00,Default,,0,0,0,,"Taste," you said?
+Dialogue: 0,0:04:53.12,0:04:56.16,Default,,0,0,0,,-This is really yummy.\N-What?
+Dialogue: 0,0:04:56.24,0:04:59.48,Default,,0,0,0,,Ha! You're so arrogant.\NYou deserve my Food Shot attacks!
+Dialogue: 0,0:04:59.56,0:05:02.24,Default,,0,0,0,,Food Shots, eh?
+Dialogue: 0,0:05:08.52,0:05:11.52,Default,,0,0,0,,Don't worry, BoBoiBoy!\NI'm going to turn him into a fish cracker!
+Dialogue: 0,0:05:18.96,0:05:20.96,Default,,0,0,0,,Solid Waste Shot!
+Dialogue: 0,0:05:21.04,0:05:22.52,Default,,0,0,0,,Fish Cracker Shot!
+Dialogue: 0,0:05:28.72,0:05:30.12,Default,,0,0,0,,Pretty sharp shooting!
+Dialogue: 0,0:05:31.52,0:05:32.56,Default,,0,0,0,,What?
+Dialogue: 0,0:05:34.40,0:05:36.28,Default,,0,0,0,,Mine is sharper!
+Dialogue: 0,0:05:37.48,0:05:39.08,Default,,0,0,0,,That smells really good!
+Dialogue: 0,0:05:40.32,0:05:41.32,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:05:41.40,0:05:43.08,Default,,0,0,0,,Earth Punch!
+Dialogue: 0,0:05:49.48,0:05:52.88,Default,,0,0,0,,I didn't expect the Armored Monster\Nto get beaten that easily.
+Dialogue: 0,0:05:52.96,0:05:54.96,Default,,0,0,0,,We have to help him, Probe!
+Dialogue: 0,0:05:55.04,0:05:57.76,Default,,0,0,0,,The enemy of our enemy is our friend!
+Dialogue: 0,0:05:59.68,0:06:02.76,Default,,0,0,0,,Here! Unveil the new weapon\Nyou bought from Bago Go this morning!
+Dialogue: 0,0:06:04.24,0:06:05.44,Default,,0,0,0,,{\an8}All right, Mr. Boss.
+Dialogue: 0,0:06:05.52,0:06:06.88,Default,,0,0,0,,{\an8}Behold!
+Dialogue: 0,0:06:06.96,0:06:11.96,Default,,0,0,0,,{\an8}Bago Go's special limited-edition\NJero-Jero Superhero Suit!
+Dialogue: 0,0:06:12.04,0:06:13.32,Default,,0,0,0,,What?
+Dialogue: 0,0:06:13.40,0:06:15.76,Default,,0,0,0,,Why did you buy this circus suit?
+Dialogue: 0,0:06:15.84,0:06:18.28,Default,,0,0,0,,EARLIER TODAY…
+Dialogue: 0,0:06:18.36,0:06:22.32,Default,,0,0,0,,This Megaton Eton X500 is super cheap.
+Dialogue: 0,0:06:22.40,0:06:24.16,Default,,0,0,0,,It's only 300 thousand and 30 cents.
+Dialogue: 0,0:06:25.32,0:06:26.76,Default,,0,0,0,,I think I'll get ten!
+Dialogue: 0,0:06:27.48,0:06:28.52,Default,,0,0,0,,{\i1}What is that?{\i0}
+Dialogue: 0,0:06:28.60,0:06:30.52,Default,,0,0,0,,What? Oh, this?
+Dialogue: 0,0:06:30.60,0:06:33.12,Default,,0,0,0,,This is my kid's birthday party su--
+Dialogue: 0,0:06:34.24,0:06:39.00,Default,,0,0,0,,I mean, this is the special,\Nlimited-edition Jero-Jero Superhero Suit!
+Dialogue: 0,0:06:39.08,0:06:42.04,Default,,0,0,0,,That sounds totally hot!\NWhat's so special about it?
+Dialogue: 0,0:06:43.60,0:06:45.76,Default,,0,0,0,,{\i1}This is no ordinary suit, sir.{\i0}
+Dialogue: 0,0:06:45.84,0:06:49.44,Default,,0,0,0,,{\i1}If you wear it,{\i0}\N{\i1}you'll instantly turn into a superhero!{\i0}
+Dialogue: 0,0:06:50.40,0:06:52.88,Default,,0,0,0,,You acquire superhero powers\Njust by wearing it?
+Dialogue: 0,0:06:52.96,0:06:54.52,Default,,0,0,0,,Superhero powers?
+Dialogue: 0,0:06:54.60,0:06:58.04,Default,,0,0,0,,Just a minute. Let me see.\NSuperhero powers?
+Dialogue: 0,0:06:58.12,0:06:59.52,Default,,0,0,0,,{\an8}KID'S PARTY COSTUME
+Dialogue: 0,0:06:59.60,0:07:01.24,Default,,0,0,0,,This is legit!
+Dialogue: 0,0:07:01.32,0:07:05.04,Default,,0,0,0,,It's beyond reasonable doubt!\NThis definitely has superhero powers!
+Dialogue: 0,0:07:06.40,0:07:08.08,Default,,0,0,0,,What kind of superhero powers?
+Dialogue: 0,0:07:08.16,0:07:09.48,Default,,0,0,0,,The power of confidence.
+Dialogue: 0,0:07:09.56,0:07:13.20,Default,,0,0,0,,{\i1}What? Confidence? That's also a power?{\i0}
+Dialogue: 0,0:07:13.28,0:07:14.96,Default,,0,0,0,,Of course!
+Dialogue: 0,0:07:15.04,0:07:17.64,Default,,0,0,0,,That's the secret of all superheroes!
+Dialogue: 0,0:07:17.72,0:07:20.40,Default,,0,0,0,,They are always confident.\NThat's why they always win!
+Dialogue: 0,0:07:22.72,0:07:26.80,Default,,0,0,0,,-Can you take the heat?\N-No!
+Dialogue: 0,0:07:27.64,0:07:29.00,Default,,0,0,0,,Don't give up! Attack!
+Dialogue: 0,0:07:29.08,0:07:31.92,Default,,0,0,0,,Got it! Thunderstorm Graze!
+Dialogue: 0,0:07:32.00,0:07:34.68,Default,,0,0,0,,You're right! Confident like BoBoiBoy!
+Dialogue: 0,0:07:34.76,0:07:37.60,Default,,0,0,0,,All right! I'll get it!
+Dialogue: 0,0:07:37.68,0:07:39.12,Default,,0,0,0,,How much is it?
+Dialogue: 0,0:07:39.20,0:07:41.44,Default,,0,0,0,,It's really cheap.
+Dialogue: 0,0:07:42.48,0:07:44.48,Default,,0,0,0,,After the discount, it is only
+Dialogue: 0,0:07:44.56,0:07:46.84,Default,,0,0,0,,30 million and 30 cents!
+Dialogue: 0,0:07:46.92,0:07:47.92,Default,,0,0,0,,So pricey!
+Dialogue: 0,0:07:48.00,0:07:51.40,Default,,0,0,0,,{\i1}I might as well get{\i0}\N{\i1}the Megaton Eton X500 bomb.{\i0}
+Dialogue: 0,0:07:51.48,0:07:54.36,Default,,0,0,0,,Oh, come on! What logic are you using?
+Dialogue: 0,0:07:54.44,0:07:58.48,Default,,0,0,0,,This Megaton Eton bomb has zero discount!\NYou don't save anything!
+Dialogue: 0,0:07:58.56,0:08:01.68,Default,,0,0,0,,But if you buy\Nthis special Jero-Jero Superhero Suit,
+Dialogue: 0,0:08:01.76,0:08:03.76,Default,,0,0,0,,there is an 80 percent discount!
+Dialogue: 0,0:08:04.68,0:08:07.16,Default,,0,0,0,,{\i1}The original price{\i0}\N{\i1}was more than 150 million!{\i0}
+Dialogue: 0,0:08:07.24,0:08:10.72,Default,,0,0,0,,After the discount,\Nit is only 30 million and 30 cents!
+Dialogue: 0,0:08:11.44,0:08:13.96,Default,,0,0,0,,You save 120 million,\None ringgit and 20 cents!
+Dialogue: 0,0:08:14.80,0:08:17.20,Default,,0,0,0,,What a bargain! I get to save millions!
+Dialogue: 0,0:08:17.28,0:08:21.28,Default,,0,0,0,,{\i1}You're smart!{\i0}\N{\i1}All that education did not go to waste.{\i0}
+Dialogue: 0,0:08:21.36,0:08:24.08,Default,,0,0,0,,Dad, where is my birthday party costume?
+Dialogue: 0,0:08:25.60,0:08:27.24,Default,,0,0,0,,I haven't bought it yet, son.
+Dialogue: 0,0:08:27.32,0:08:29.44,Default,,0,0,0,,Take this trolley of money.\NBuy an ice cream.
+Dialogue: 0,0:08:29.52,0:08:30.60,Default,,0,0,0,,{\i1}Yes, Dad.{\i0}
+Dialogue: 0,0:08:30.68,0:08:32.68,Default,,0,0,0,,What a cute kid.
+Dialogue: 0,0:08:32.76,0:08:35.00,Default,,0,0,0,,All right! I'll take two!
+Dialogue: 0,0:08:36.16,0:08:38.80,Default,,0,0,0,,So, do you feel confident, Mr. Boss?
+Dialogue: 0,0:08:40.56,0:08:42.12,Default,,0,0,0,,Maybe. A little bit.
+Dialogue: 0,0:08:44.36,0:08:45.84,Default,,0,0,0,,See? It works!
+Dialogue: 0,0:08:45.92,0:08:47.64,Default,,0,0,0,,It was worth it!
+Dialogue: 0,0:08:47.72,0:08:50.96,Default,,0,0,0,,What? Oh no! They're about to capture\Nthe Armored Monster!
+Dialogue: 0,0:08:51.68,0:08:53.44,Default,,0,0,0,,We don't have much time left.
+Dialogue: 0,0:08:53.52,0:08:55.44,Default,,0,0,0,,Hurry, Probe! We have to save him!
+Dialogue: 0,0:08:57.92,0:09:00.00,Default,,0,0,0,,Go back to where you came from.
+Dialogue: 0,0:09:00.08,0:09:02.48,Default,,0,0,0,,Yeah. Your armor has been destroyed.\NYou've lost!
+Dialogue: 0,0:09:02.56,0:09:05.20,Default,,0,0,0,,You think\Nthat's the only armor I've got, bro?
+Dialogue: 0,0:09:05.28,0:09:07.96,Default,,0,0,0,,That was just for show!
+Dialogue: 0,0:09:15.08,0:09:16.32,Default,,0,0,0,,Why did he go into the bin?
+Dialogue: 0,0:09:16.40,0:09:17.68,Default,,0,0,0,,Are you that hungry, bro?
+Dialogue: 0,0:09:19.76,0:09:21.88,Default,,0,0,0,,Hey, trash monster, come out.
+Dialogue: 0,0:09:21.96,0:09:23.72,Default,,0,0,0,,It stinks. What?
+Dialogue: 0,0:09:25.44,0:09:26.72,Default,,0,0,0,,Look out, Gopal!
+Dialogue: 0,0:09:48.84,0:09:51.80,Default,,0,0,0,,Gosh! How did he get himself\Nthis new suit?
+Dialogue: 0,0:09:51.88,0:09:57.08,Default,,0,0,0,,I can regenerate new armor\Nout of garbage and other unused items!
+Dialogue: 0,0:09:57.80,0:09:59.08,Default,,0,0,0,,Let me finish him!
+Dialogue: 0,0:09:59.16,0:10:00.60,Default,,0,0,0,,Transformation…
+Dialogue: 0,0:10:03.48,0:10:04.44,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:10:05.96,0:10:08.24,Default,,0,0,0,,I can't stand this foul smell!
+Dialogue: 0,0:10:09.04,0:10:11.56,Default,,0,0,0,,Rubbish Shot!
+Dialogue: 0,0:10:11.64,0:10:13.00,Default,,0,0,0,,Shadow Cocoon!
+Dialogue: 0,0:10:16.36,0:10:18.48,Default,,0,0,0,,I can't hold this for long.
+Dialogue: 0,0:10:18.56,0:10:20.68,Default,,0,0,0,,Let me use my Fire powers.
+Dialogue: 0,0:10:20.76,0:10:21.64,Default,,0,0,0,,BoBoiBoy Fi--
+Dialogue: 0,0:10:21.72,0:10:22.64,Default,,0,0,0,,Don't, BoBoiBoy!
+Dialogue: 0,0:10:23.44,0:10:26.84,Default,,0,0,0,,His armor is made out of waste\Nand recyclables.
+Dialogue: 0,0:10:26.92,0:10:29.44,Default,,0,0,0,,If there's methane gas, it could explode!
+Dialogue: 0,0:10:29.52,0:10:33.28,Default,,0,0,0,,Right. We might trigger open burning\Nand cause air pollution!
+Dialogue: 0,0:10:33.36,0:10:35.40,Default,,0,0,0,,What if I use my Water powers?
+Dialogue: 0,0:10:35.48,0:10:37.80,Default,,0,0,0,,No! You'll create contaminated water!
+Dialogue: 0,0:10:38.84,0:10:39.96,Default,,0,0,0,,Just attack already!
+Dialogue: 0,0:10:43.12,0:10:45.68,Default,,0,0,0,,Powerful Punch Flurry!
+Dialogue: 0,0:10:48.32,0:10:49.76,Default,,0,0,0,,Super Speed Power!
+Dialogue: 0,0:11:02.96,0:11:04.76,Default,,0,0,0,,You sit here quietly.
+Dialogue: 0,0:11:05.64,0:11:07.84,Default,,0,0,0,,I can still fight--
+Dialogue: 0,0:11:13.20,0:11:14.88,Default,,0,0,0,,BoBoiBoy Quake!
+Dialogue: 0,0:11:14.96,0:11:16.60,Default,,0,0,0,,Earth Pillar!
+Dialogue: 0,0:11:18.04,0:11:19.96,Default,,0,0,0,,Multiple Attacks!
+Dialogue: 0,0:11:25.32,0:11:26.96,Default,,0,0,0,,The attack is working!
+Dialogue: 0,0:11:30.92,0:11:32.96,Default,,0,0,0,,Armor Vacuum!
+Dialogue: 0,0:11:35.92,0:11:37.60,Default,,0,0,0,,No problem, bro.
+Dialogue: 0,0:11:37.68,0:11:41.24,Default,,0,0,0,,As long as there's trash around,\NI can make myself new armor!
+Dialogue: 0,0:11:43.60,0:11:46.56,Default,,0,0,0,,How are we going to defeat him?
+Dialogue: 0,0:11:46.64,0:11:49.08,Default,,0,0,0,,There's too much trash all around town!
+Dialogue: 0,0:11:50.44,0:11:51.36,Default,,0,0,0,,I know!
+Dialogue: 0,0:11:51.44,0:11:54.60,Default,,0,0,0,,Ying! We need everyone's help\Nto collect the rubbish.
+Dialogue: 0,0:11:57.16,0:11:58.04,Default,,0,0,0,,Wait for me!
+Dialogue: 0,0:11:58.12,0:12:01.12,Default,,0,0,0,,I don't want to stay here.\NThe trashy alien stinks!
+Dialogue: 0,0:12:01.20,0:12:04.00,Default,,0,0,0,,What? Did you call me "trashy alien"?
+Dialogue: 0,0:12:04.92,0:12:06.08,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:12:06.16,0:12:07.60,Default,,0,0,0,,Shadow Binder!
+Dialogue: 0,0:12:09.04,0:12:10.16,Default,,0,0,0,,You dare challenge me!
+Dialogue: 0,0:12:10.24,0:12:13.24,Default,,0,0,0,,How can we fight\Nwith just the two of us, BoBoiBoy?
+Dialogue: 0,0:12:14.16,0:12:16.84,Default,,0,0,0,,Us three! Earth Golem!
+Dialogue: 0,0:12:34.00,0:12:35.84,Default,,0,0,0,,Hey! What on earth is going on?
+Dialogue: 0,0:12:35.92,0:12:38.08,Default,,0,0,0,,-Have you won?\N-Not yet, Dad.
+Dialogue: 0,0:12:38.16,0:12:39.60,Default,,0,0,0,,We need everyone's help.
+Dialogue: 0,0:12:39.68,0:12:41.64,Default,,0,0,0,,Help? What sort of help?
+Dialogue: 0,0:12:41.72,0:12:45.48,Default,,0,0,0,,Help to clean up the residential area\Nand throw away all the trash.
+Dialogue: 0,0:12:46.36,0:12:49.52,Default,,0,0,0,,There's so much trash!\NHow are we going to clean it up?
+Dialogue: 0,0:12:49.60,0:12:53.76,Default,,0,0,0,,It's easy.\NJust sort it according to its category.
+Dialogue: 0,0:12:53.84,0:12:56.96,Default,,0,0,0,,Throw out disposable waste\Ninto the green bins.
+Dialogue: 0,0:12:57.04,0:12:58.76,Default,,0,0,0,,We'll recycle it.
+Dialogue: 0,0:12:59.88,0:13:02.48,Default,,0,0,0,,Isn't it easier to just throw it all away?
+Dialogue: 0,0:13:02.56,0:13:03.96,Default,,0,0,0,,Why recycle?
+Dialogue: 0,0:13:04.04,0:13:08.72,Default,,0,0,0,,No can do! If we don't recycle,\Nthe collection area will pile up!
+Dialogue: 0,0:13:09.48,0:13:10.48,Default,,0,0,0,,You're right.
+Dialogue: 0,0:13:11.08,0:13:14.40,Default,,0,0,0,,The Armored Monster\Nis just going to get stronger!
+Dialogue: 0,0:13:14.48,0:13:16.16,Default,,0,0,0,,Let's recycle!
+Dialogue: 0,0:13:16.24,0:13:18.08,Default,,0,0,0,,How do we separate the thrash?
+Dialogue: 0,0:13:18.16,0:13:20.80,Default,,0,0,0,,Plastic, paper, and other.
+Dialogue: 0,0:13:20.88,0:13:24.32,Default,,0,0,0,,Some examples of plastic\Nare bottled drinks,
+Dialogue: 0,0:13:24.40,0:13:28.20,Default,,0,0,0,,plastic bags, plastic food bags,\Nand Styrofoam containers.
+Dialogue: 0,0:13:29.04,0:13:33.24,Default,,0,0,0,,For paper, there are old newspapers,\Nreceipts, magazines, and cardboard boxes.
+Dialogue: 0,0:13:33.32,0:13:38.36,Default,,0,0,0,,Others are canned drinks, glass bottles,\Naluminum food containers, et cetera.
+Dialogue: 0,0:13:38.44,0:13:39.64,Default,,0,0,0,,-Got it?\N-Got it!
+Dialogue: 0,0:13:39.72,0:13:41.08,Default,,0,0,0,,Let's do this!
+Dialogue: 0,0:13:50.60,0:13:51.76,Default,,0,0,0,,Here you go, Ying!
+Dialogue: 0,0:13:51.84,0:13:53.20,Default,,0,0,0,,Thanks, Gopal!
+Dialogue: 0,0:14:00.76,0:14:02.32,Default,,0,0,0,,Gravity Manipulation Power!
+Dialogue: 0,0:14:10.60,0:14:11.76,Default,,0,0,0,,Thanks a lot!
+Dialogue: 0,0:14:11.84,0:14:13.20,Default,,0,0,0,,You're welcome!
+Dialogue: 0,0:14:14.60,0:14:16.76,Default,,0,0,0,,More people are starting to help!
+Dialogue: 0,0:14:18.00,0:14:20.56,Default,,0,0,0,,But there's still so much trash!\NLook at that!
+Dialogue: 0,0:14:21.84,0:14:25.00,Default,,0,0,0,,Don't worry! I'll speed things up!
+Dialogue: 0,0:14:25.08,0:14:26.40,Default,,0,0,0,,Super Speed Power!
+Dialogue: 0,0:14:36.12,0:14:38.04,Default,,0,0,0,,Solid Waste Shot!
+Dialogue: 0,0:14:41.08,0:14:43.00,Default,,0,0,0,,You're not the only one with thick skin.
+Dialogue: 0,0:14:45.76,0:14:48.56,Default,,0,0,0,,Do not worry, my evil accomplice!
+Dialogue: 0,0:14:48.64,0:14:52.16,Default,,0,0,0,,We are ready to assist you at any time!
+Dialogue: 0,0:14:54.20,0:14:56.80,Default,,0,0,0,,Who is that dude? Your friend?
+Dialogue: 0,0:14:57.64,0:14:59.96,Default,,0,0,0,,I have no idea who they are either.
+Dialogue: 0,0:15:01.16,0:15:03.12,Default,,0,0,0,,Guys, that's Adu Du and Probe.
+Dialogue: 0,0:15:05.24,0:15:08.36,Default,,0,0,0,,We are Jero-Jero Superheroes!
+Dialogue: 0,0:15:08.44,0:15:12.40,Default,,0,0,0,,Superheroes are good guys.\NYou're helping out the bad guy!
+Dialogue: 0,0:15:13.32,0:15:14.88,Default,,0,0,0,,That's kind of true.
+Dialogue: 0,0:15:15.92,0:15:20.92,Default,,0,0,0,,We're not Jero-Jero Superheroes,\Nbut Jero-Jero Supervillains!
+Dialogue: 0,0:15:23.56,0:15:25.00,Default,,0,0,0,,So, it's Adu Du!
+Dialogue: 0,0:15:25.08,0:15:26.56,Default,,0,0,0,,Jero-Jero it is, then.
+Dialogue: 0,0:15:26.64,0:15:31.20,Default,,0,0,0,,If you really want to help me,\Nlet's attack this snotty kid together!
+Dialogue: 0,0:15:31.28,0:15:32.52,Default,,0,0,0,,Come! Probe!
+Dialogue: 0,0:15:34.88,0:15:37.20,Default,,0,0,0,,BoBoiBoy! You fight that crab!
+Dialogue: 0,0:15:37.28,0:15:38.60,Default,,0,0,0,,Let me deal with these two.
+Dialogue: 0,0:15:39.64,0:15:41.84,Default,,0,0,0,,Shadow Tiger! Attack!
+Dialogue: 0,0:15:52.08,0:15:53.24,Default,,0,0,0,,So tired.
+Dialogue: 0,0:16:00.92,0:16:03.12,Default,,0,0,0,,It's finally clean! Yay!
+Dialogue: 0,0:16:05.68,0:16:07.56,Default,,0,0,0,,I can finally breathe again.
+Dialogue: 0,0:16:07.64,0:16:11.44,Default,,0,0,0,,Wow, I can't believe how clean\Nand wonderful our town looks.
+Dialogue: 0,0:16:11.52,0:16:15.44,Default,,0,0,0,,Yeah. We're lucky these kids taught us\Nhow to sort our trash and recycle.
+Dialogue: 0,0:16:15.52,0:16:20.00,Default,,0,0,0,,That's true! If not, the Armored Monster\Nwould keep getting stronger!
+Dialogue: 0,0:16:20.84,0:16:22.24,Default,,0,0,0,,We have to help BoBoiBoy!
+Dialogue: 0,0:16:22.32,0:16:23.52,Default,,0,0,0,,-Let's go!\N-Let's go!
+Dialogue: 0,0:16:27.28,0:16:28.96,Default,,0,0,0,,Shadow Fingers!
+Dialogue: 0,0:16:40.72,0:16:43.36,Default,,0,0,0,,Jero-Jero Supervillain Blast!
+Dialogue: 0,0:16:53.28,0:16:55.76,Default,,0,0,0,,Breaker Claw Attack!
+Dialogue: 0,0:16:58.60,0:16:59.80,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:16:59.88,0:17:02.60,Default,,0,0,0,,-Earth Wa--\N-Plastic Launchers!
+Dialogue: 0,0:17:05.84,0:17:07.72,Default,,0,0,0,,Yay, we've won!
+Dialogue: 0,0:17:07.80,0:17:10.36,Default,,0,0,0,,Thank you, Clown Du and Bob.
+Dialogue: 0,0:17:10.44,0:17:12.84,Default,,0,0,0,,You're the best\NJero-Jero Supervillains ever!
+Dialogue: 0,0:17:14.36,0:17:16.32,Default,,0,0,0,,He got our names wrong, Mr. Boss.
+Dialogue: 0,0:17:16.40,0:17:18.16,Default,,0,0,0,,It's okay. He's praising us.
+Dialogue: 0,0:17:18.88,0:17:23.04,Default,,0,0,0,,Now, let's blow\Nthese two superheroes away.
+Dialogue: 0,0:17:23.12,0:17:25.68,Default,,0,0,0,,Let's use the Laser Destroyer, Probe!
+Dialogue: 0,0:17:28.16,0:17:29.40,Default,,0,0,0,,Laser Destr--
+Dialogue: 0,0:17:29.48,0:17:31.16,Default,,0,0,0,,Gravitational Weight!
+Dialogue: 0,0:17:33.40,0:17:36.24,Default,,0,0,0,,Thousand Speed Kick!
+Dialogue: 0,0:17:42.76,0:17:44.44,Default,,0,0,0,,Armor Propeller!
+Dialogue: 0,0:17:45.20,0:17:46.96,Default,,0,0,0,,Red Carrot Donut Shot!
+Dialogue: 0,0:17:49.92,0:17:52.56,Default,,0,0,0,,Couldn't you have changed it\Ninto anything else?
+Dialogue: 0,0:17:52.64,0:17:54.36,Default,,0,0,0,,Red Carrot Donuts!
+Dialogue: 0,0:17:54.44,0:17:57.24,Default,,0,0,0,,Stop! That's made out of garbage!
+Dialogue: 0,0:17:57.32,0:17:59.64,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:17:59.72,0:18:01.16,Default,,0,0,0,,Super Powerful Punch!
+Dialogue: 0,0:18:08.20,0:18:09.76,Default,,0,0,0,,Vacuum-- What?
+Dialogue: 0,0:18:09.84,0:18:12.36,Default,,0,0,0,,Where did all the trash go?
+Dialogue: 0,0:18:14.28,0:18:16.56,Default,,0,0,0,,We've recycled and disposed of all of it!
+Dialogue: 0,0:18:17.60,0:18:19.56,Default,,0,0,0,,Looks like he can't regenerate anymore!
+Dialogue: 0,0:18:19.64,0:18:23.08,Default,,0,0,0,,No! This can't be! Besties!
+Dialogue: 0,0:18:25.00,0:18:28.76,Default,,0,0,0,,-Let's make a run for it, Probe!\N-Jero-Jero Supervillains, signing off!
+Dialogue: 0,0:18:30.60,0:18:33.12,Default,,0,0,0,,What now? You don't have armor anymore.
+Dialogue: 0,0:18:33.20,0:18:35.80,Default,,0,0,0,,That's right.\NYou can't avoid this next move.
+Dialogue: 0,0:18:35.88,0:18:38.24,Default,,0,0,0,,BoBoiBoy Thunderstorm!
+Dialogue: 0,0:18:41.84,0:18:42.72,Default,,0,0,0,,No!
+Dialogue: 0,0:18:49.00,0:18:51.36,Default,,0,0,0,,Yay! Our town is safe again!
+Dialogue: 0,0:18:57.48,0:19:00.68,Default,,0,0,0,,Looks like we failed, Mr. Boss.
+Dialogue: 0,0:19:00.76,0:19:02.12,Default,,0,0,0,,Failed?
+Dialogue: 0,0:19:05.40,0:19:08.36,Default,,0,0,0,,Huh? Why are you laughing, Mr. Boss?
+Dialogue: 0,0:19:10.28,0:19:14.08,Default,,0,0,0,,We didn't fail, Probe! We succeeded!
+Dialogue: 0,0:19:14.16,0:19:15.96,Default,,0,0,0,,What? Succeeded?
+Dialogue: 0,0:19:16.04,0:19:20.16,Default,,0,0,0,,That is correct, Probe.\NI have found my new life's purpose.
+Dialogue: 0,0:19:20.24,0:19:23.84,Default,,0,0,0,,If BoBoiBoy's mission\Nis to protect good people,
+Dialogue: 0,0:19:23.92,0:19:25.72,Default,,0,0,0,,then my mission is
+Dialogue: 0,0:19:25.80,0:19:29.36,Default,,0,0,0,,to protect the villains of the world.
+Dialogue: 0,0:19:33.36,0:19:35.44,Default,,0,0,0,,Starting from today,
+Dialogue: 0,0:19:35.52,0:19:38.40,Default,,0,0,0,,we are Jero-Jero Supervillains!
+Dialogue: 0,0:19:38.48,0:19:42.60,Default,,0,0,0,,We are BFFs of evil, partners in crime.
+Dialogue: 0,0:19:46.60,0:19:49.48,Default,,0,0,0,,Master, the Armored Monster has failed.
+Dialogue: 0,0:19:49.56,0:19:54.84,Default,,0,0,0,,It's all right. He is the start\Nof my revenge operation.
+Dialogue: 0,0:19:54.92,0:19:58.32,Default,,0,0,0,,Computer, head to Earth at maximum speed!
+Dialogue: 0,0:20:01.60,0:20:05.28,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:05.36,0:20:09.92,Default,,0,0,0,,{\i1}Come on, everybody, let's go out anyway{\i0}
+Dialogue: 0,0:20:10.00,0:20:14.72,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:20:15.56,0:20:18.40,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:20:28.72,0:20:31.72,Default,,0,0,0,,{\i1}Trouble awaits{\i0}
+Dialogue: 0,0:20:31.80,0:20:35.08,Default,,0,0,0,,{\i1}With every step you enter a new lane{\i0}
+Dialogue: 0,0:20:35.16,0:20:38.24,Default,,0,0,0,,{\i1}To catch you by surprise{\i0}
+Dialogue: 0,0:20:38.32,0:20:42.32,Default,,0,0,0,,{\i1}So, we're ready to put up a fight{\i0}
+Dialogue: 0,0:20:42.40,0:20:45.12,Default,,0,0,0,,{\i1}Trust in me{\i0}
+Dialogue: 0,0:20:45.20,0:20:48.64,Default,,0,0,0,,{\i1}I am always here for you{\i0}
+Dialogue: 0,0:20:48.72,0:20:51.72,Default,,0,0,0,,{\i1}Every step of the way{\i0}
+Dialogue: 0,0:20:51.80,0:20:55.60,Default,,0,0,0,,{\i1}Right beside you to the finish line{\i0}
+Dialogue: 0,0:20:55.68,0:20:58.88,Default,,0,0,0,,{\i1}It doesn't matter if the skies are gray{\i0}
+Dialogue: 0,0:20:58.96,0:21:03.60,Default,,0,0,0,,{\i1}Come on, everybody let's go out anyway{\i0}
+Dialogue: 0,0:21:03.68,0:21:08.24,Default,,0,0,0,,{\i1}We'll take on anything that comes our way{\i0}
+Dialogue: 0,0:21:09.08,0:21:12.08,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:12.16,0:21:15.48,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:15.56,0:21:18.44,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:19.28,0:21:22.36,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:22.44,0:21:25.48,Default,,0,0,0,,{\i1}And I promise at all times{\i0}
+Dialogue: 0,0:21:25.56,0:21:28.96,Default,,0,0,0,,{\i1}I will stay right by your side{\i0}
+Dialogue: 0,0:21:29.04,0:21:32.08,Default,,0,0,0,,{\i1}I'll see you through every time{\i0}
+Dialogue: 0,0:21:32.16,0:21:35.68,Default,,0,0,0,,{\i1}Don't worry, hold on to me tight{\i0}
+Dialogue: 0,0:21:35.76,0:21:38.96,Default,,0,0,0,,{\i1}I will never walk out on you{\i0}
+Dialogue: 0,0:21:39.04,0:21:42.76,Default,,0,0,0,,{\i1}I will never leave!{\i0}
+Dialogue: 0,0:21:42.84,0:21:45.72,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:45.80,0:21:49.00,Default,,0,0,0,,{\i1}Let's go for a ride{\i0}
+Dialogue: 0,0:21:49.08,0:21:52.16,Default,,0,0,0,,{\i1}We're right on time{\i0}
+Dialogue: 0,0:21:53.00,0:21:56.16,Default,,0,0,0,,{\i1}Hang on tight{\i0}
+Dialogue: 0,0:21:56.24,0:21:59.84,Default,,0,0,0,,{\i1}Hang on tight{\i0}
